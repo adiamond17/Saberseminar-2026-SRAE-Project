@@ -1,0 +1,1 @@
+Includes all code files used to create and generate my project presented at Saberseminar 2026: Protecting the Lead - Introducing Shutdown Rate Above Expected (SRAE) as a Measure of High Leverage Threat Prevention.
